@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# PyInstaller build output
+build/
+dist/
+*.spec
+
+# User settings (each person has their own)
+settings.json
+
+# Editors
+.idea/
+.vscode/
