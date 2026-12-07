@@ -60,6 +60,15 @@ python test_main.py
 
 Test mode doesn't change your saved settings.
 
+## Running tests
+
+The unit tests are in the `tests/` folder. They use fake (mock) windows, files and tray icons,
+so no window opens and your real `settings.json` is never touched:
+
+```
+python -m unittest -v
+```
+
 ## Build a Windows .exe
 
 Use PyInstaller to make a single `.exe` file that runs without Python installed:
@@ -91,6 +100,7 @@ pyinstaller --onefile --windowed --name BreakBuddy_Test test_main.py
 | `messages.py` | The list of break messages (add your own!) |
 | `settings.py` | Loads and saves `settings.json` |
 | `requirements.txt` | Python libraries the app needs |
+| `tests/` | Unit tests with mock data (`python -m unittest -v`) |
 
 ## How it works (for beginners)
 
